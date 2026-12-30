@@ -31,7 +31,7 @@ An AI search tool for lawyers. It finds answers in legal documents and links eac
 
 <sub>Python, PyTorch, Transformers, ONNX</sub>
 
-[Live demo](https://vaidh-legal.streamlit.app) · [Code](https://github.com/vivekkash2125-star/vaidh)
+[Live demo](https://vaidh-legal.streamlit.app) · [Code](https://github.com/vivekjaiswal-dev/vaidh)
 
 </td>
 <td width="50%" valign="top">
